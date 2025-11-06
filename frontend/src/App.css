@@ -1,0 +1,29 @@
+.App {
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+.card {
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  transition: box-shadow 0.2s ease-in-out;
+}
+
+.card:hover {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.text-warning {
+  color: #ffc107 !important;
+}
+
+.star-rating {
+  font-size: 1.2em;
+}
+
+.btn {
+  border-radius: 0.375rem;
+}
+
+.form-control {
+  border-radius: 0.375rem;
+}
